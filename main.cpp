@@ -41,20 +41,33 @@ void mod_cycle() {
     (void)acc;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int brisk_boulder();
-extern "C" void calm_bridge();
-extern "C" void gentle_willow();
-extern "C" void brisk_beacon();
-extern "C" void radiant_harbor();
+extern "C" void ivory_meadow();
+extern "C" void calm_thicket();
 
 int main() {
     sum_odds();
     least_multiple();
     text_contains();
     mod_cycle();
-    calm_bridge();
-    gentle_willow();
-    brisk_beacon();
-    radiant_harbor();
+    collect_triples();
+    average_values();
+    ivory_meadow();
+    calm_thicket();
     return brisk_boulder();
 }
